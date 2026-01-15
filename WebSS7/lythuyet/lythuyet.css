@@ -1,0 +1,38 @@
+* {
+    width: 0px;
+    height: 0px;
+    box-sizing: border-box;
+}
+.text {
+    background-color: pink;
+    width: 200px;
+    height: 100px;
+    border: 10px solid red;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 100px;
+}
+.textv2 {
+    background-color: rgb(208, 0, 35,);
+    width: 200px;
+    height: 100px;
+}
+.cha {
+    width: 300px;
+    height: 300px;
+    border: 5px solid black;
+    background: image();
+}
+.con1 {
+    width: 100px;
+    height: 100px;
+    border: 5px solid red;
+    position: relative;
+    top: 100px;
+    left: 150px;
+}
+.con2 {
+    width: 100px;
+    height: 100px;
+    border: 5px solid red;
+}
